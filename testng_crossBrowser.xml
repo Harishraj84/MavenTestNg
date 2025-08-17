@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Testng.xml demo">
+    <test name="Cross Browser Test chrome">
+        <parameter name="Browser" value="chrome"> </parameter>
+        <parameter name="Version" value="103.0"> </parameter>
+        <parameter name="Platform" value="Windows 10"> </parameter>
+        <classes>
+            <class name="Tests.CrossBrowserTesting">
+            </class>
+        </classes>
+    </test>
+    <test name="Cross Browser Test edge">
+        <parameter name="Browser" value="edge"> </parameter>
+        <parameter name="Version" value="103.0"> </parameter>
+        <parameter name="Platform" value="Windows 10"> </parameter>
+        <classes>
+            <class name="Tests.CrossBrowserTesting">
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Testng.xml demo">
+    <parameter name="nameC" value="Harish"/>
+    <test name="LambdaTest e-commerce playground tests" parallel="methods">
+        <classes>
+            <class name="Tests.SecondClassWithParameter">
+                <parameter name="nameC" value="Harish_Method"/>
+                <methods>
+                    <include name="testSomething"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
